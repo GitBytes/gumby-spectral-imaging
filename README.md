@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained.
+> The code is provided for historical reference and may contain unpatched or unknown vulnerabilities.
+> It should not be used in production systems.
+
 # gumby-spectral-imaging
 Contains code for the experiments in:
 - [Quantifying the robustness of deep multispectral segmentation models against natural perturbations and data poisoning](https://arxiv.org/abs/2305.11347): MSI_robustness  
